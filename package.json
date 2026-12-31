@@ -42,9 +42,5 @@
     },
     "bugs": {
         "url": "https://github.com/marlonschlosshauer/marlonschlosshauer.de/issues"
-    },
-    "overrides": {
-        "@types/react": "19.3.4",
-        "@types/react-dom": "19.3.0"
     }
 }
