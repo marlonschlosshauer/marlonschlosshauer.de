@@ -1,0 +1,13 @@
+{
+    "$schema": "./node_modules/oxlint/configuration_schema.json",
+    "categories": {
+        "correctness": "error",
+        "suspicious": "warn"
+    },
+    "plugins": ["typescript", "react", "jsx-a11y", "nextjs"],
+    "rules": {
+        "typescript/no-empty-object-type": "off",
+        "typescript/no-explicit-any": "off",
+        "react/react-in-jsx-scope": "off"
+    }
+}
