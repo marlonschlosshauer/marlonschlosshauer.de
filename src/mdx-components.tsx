@@ -1,8 +1,8 @@
-import { ComponentPropsWithoutRef } from "react";
-import type { MDXComponents } from "mdx/types";
-import { highlight } from "sugar-high";
 import { Anchor } from "./components/shared/anchor/Anchor";
+import { ComponentPropsWithoutRef } from "react";
+import { highlight } from "sugar-high";
 import { Link } from "./components/shared/link/Link";
+import type { MDXComponents } from "mdx/types";
 
 type HeadingProps = ComponentPropsWithoutRef<"h1">;
 type ParagraphProps = ComponentPropsWithoutRef<"p">;

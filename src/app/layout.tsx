@@ -1,11 +1,11 @@
-import { PropsWithChildren } from "react";
-import clsx from "clsx";
-import { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
-import { Header } from "@/components/header/Header";
-import { StructuredData } from "@/components/shared/structuredData/StructuredData";
-import { STRUCTURED_DATA_WEBSITE } from "@/lib/structuredData";
 import "./global.css";
+import { Metadata, Viewport } from "next";
+import clsx from "clsx";
+import { Header } from "@/components/header/Header";
+import { Inter } from "next/font/google";
+import { PropsWithChildren } from "react";
+import { STRUCTURED_DATA_WEBSITE } from "@/lib/structuredData";
+import { StructuredData } from "@/components/shared/structuredData/StructuredData";
 
 const inter = Inter({
     subsets: ["latin"],

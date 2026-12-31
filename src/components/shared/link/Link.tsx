@@ -1,6 +1,6 @@
+import Base, { LinkProps as LinksProps_ } from "next/link";
 import { FC, PropsWithChildren } from "react";
 import clsx from "clsx";
-import Base, { LinkProps as LinksProps_ } from "next/link";
 import { PropsWithClassName } from "@/types/style";
 
 export interface LinkProps extends LinksProps_ {

@@ -1,8 +1,8 @@
+import { buildMetadata } from "@/lib/meta";
+import { getBlogPosts } from "@/lib/mdx";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { StructuredData } from "@/components/shared/structuredData/StructuredData";
-import { getBlogPosts } from "@/lib/mdx";
-import { buildMetadata } from "@/lib/meta";
 
 export const generateStaticParams = async () => {
     const files = await getBlogPosts();

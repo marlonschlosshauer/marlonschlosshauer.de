@@ -1,7 +1,7 @@
-import Image from "next/image";
-import { Link } from "@/components/shared/link/Link";
 import { Bluesky } from "@/icons/Bluesky";
 import { Github } from "@/icons/Github";
+import Image from "next/image";
+import { Link } from "@/components/shared/link/Link";
 import { Twitter } from "@/icons/Twitter";
 
 export const Socials = () => (

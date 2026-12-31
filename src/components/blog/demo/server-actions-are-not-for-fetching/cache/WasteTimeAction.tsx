@@ -1,7 +1,7 @@
 "use client";
 
-import { Button } from "@/components/shared/button/Button";
 import { wasteTimeAction1, wasteTimeAction2 } from "./actions";
+import { Button } from "@/components/shared/button/Button";
 
 export const WasteTimeAction = () => {
     return (

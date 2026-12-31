@@ -1,8 +1,8 @@
 "use client";
 
 import { FC } from "react";
-import useSWR from "swr";
 import { Note } from "@/components/shared/note/client";
+import useSWR from "swr";
 import { wasteTime } from "@/lib/time";
 
 export interface AlternativeProps {

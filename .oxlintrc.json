@@ -9,6 +9,20 @@
         "typescript/no-empty-object-type": "off",
         "typescript/no-explicit-any": "off",
         "react/react-in-jsx-scope": "off",
-        "no-underscore-dangle": "off"
+        "no-underscore-dangle": "off",
+        "sort-imports": [
+            "warn",
+            {
+                "ignoreCase": true,
+                "ignoreDeclarationSort": false,
+                "ignoreMemberSort": false,
+                "memberSyntaxSortOrder": [
+                    "none",
+                    "all",
+                    "multiple",
+                    "single"
+                ]
+            }
+        ]
     }
 }

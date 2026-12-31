@@ -1,8 +1,8 @@
 import { forwardRef, useRef } from "react";
 import clsx from "clsx";
-import { useScore } from "@/lib/demo/shipping-golero/score";
 import { PropsWithClassName } from "@/types/style";
 import { Score } from "../Score/Score";
+import { useScore } from "@/lib/demo/shipping-golero/score";
 
 export interface TileProps {
     day: string;

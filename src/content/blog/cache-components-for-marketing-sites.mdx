@@ -151,11 +151,11 @@ While it is my personal conspiracy theory that the Next.js team got fed up with 
 
 Think of the following tools and how they interact with Next.js:
 
--   `"use cache"` tells it to cache a part
--   `Suspense` tells it to stream in this part if needed
--   `loading.tsx` allows you to block during page generation, by showing a fallback
--   `generateStaticParams` allows you to block during page generation, by prerendering
--   `connection` do not cache this
+- `"use cache"` tells it to cache a part
+- `Suspense` tells it to stream in this part if needed
+- `loading.tsx` allows you to block during page generation, by showing a fallback
+- `generateStaticParams` allows you to block during page generation, by prerendering
+- `connection` do not cache this
 
 The happy path of hitting only hot caches simply collapses all of this, allowing us to skip all suspense boundaries. However, when we encounter a cache MISS, we either suspend to the nearest suspense boundary or to the `loading.tsx` (if present).
 

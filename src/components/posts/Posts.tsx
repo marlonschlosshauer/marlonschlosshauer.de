@@ -1,6 +1,6 @@
-import { Star } from "@/icons/Star";
 import { getBlogPosts } from "@/lib/mdx";
 import { Link } from "../shared/link/Link";
+import { Star } from "@/icons/Star";
 import { StructuredData } from "../shared/structuredData/StructuredData";
 
 export const Posts = async () => {

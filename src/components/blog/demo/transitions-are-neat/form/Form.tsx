@@ -1,10 +1,10 @@
 "use client";
 
 import { FC, useState, useTransition } from "react";
+import { Alternative } from "./Alternative";
 import { Badge } from "@/components/shared/badge/Badge";
 import { Button } from "@/components/shared/button/Button";
 import { Select } from "@/components/shared/select/Select";
-import { Alternative } from "./Alternative";
 
 const countries = [
     { label: "Germany", value: "de" },

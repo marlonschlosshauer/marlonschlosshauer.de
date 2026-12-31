@@ -1,7 +1,7 @@
 "use client";
 
-import { FC } from "react";
 import { Clickable } from "../shared/clickable/Clickable";
+import { FC } from "react";
 import { Link } from "../shared/link/Link";
 
 export const Internal: FC = () => {

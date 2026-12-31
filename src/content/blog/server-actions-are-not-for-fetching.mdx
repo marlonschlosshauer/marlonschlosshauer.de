@@ -95,12 +95,12 @@ It is worth noting that while `unstable_cache` will be replaced by ["use cache"]
 
 Before we move on I would like to mention the [cache()](https://react.dev/reference/react/cache) function provided by React. Like the huge note at the top of the docs hint at, this function is only available in React Server Components. This has implications for how this interacts with server actions. I will keep it brief as this isn't that important:
 
--   `cache()` dedups network calls during a request on the server
--   A server action called on the server is just a function, not a server action
--   As we're about to learn, server actions run one-after another
--   If you only ever cache for the given request and server actions are 1x request per action, _you never cache_
--   If you call the action from the server it isn't a server action
--   So: You using `cache()` on a server action is useless
+- `cache()` dedups network calls during a request on the server
+- A server action called on the server is just a function, not a server action
+- As we're about to learn, server actions run one-after another
+- If you only ever cache for the given request and server actions are 1x request per action, _you never cache_
+- If you call the action from the server it isn't a server action
+- So: You using `cache()` on a server action is useless
 
 ## Server Actions run sequentially
 

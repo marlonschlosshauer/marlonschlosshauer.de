@@ -1,5 +1,5 @@
-import { PropsWithChildren } from "react";
 import { BackToTop } from "@/components/shared/top/backToTop";
+import { PropsWithChildren } from "react";
 import { Socials } from "@/components/socials/Socials";
 
 export default function BlogLayout({ children }: PropsWithChildren) {

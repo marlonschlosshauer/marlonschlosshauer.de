@@ -1,6 +1,6 @@
 import { Anchor } from "@/components/shared/anchor/Anchor";
-import { Link } from "@/components/shared/link/Link";
 import { getBlogPosts } from "@/lib/mdx";
+import { Link } from "@/components/shared/link/Link";
 
 export interface QuirksProps {
     title: string;

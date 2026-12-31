@@ -1,5 +1,5 @@
-import type { MetadataRoute } from "next";
 import { getBlogPosts } from "@/lib/mdx";
+import type { MetadataRoute } from "next";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const posts = await getBlogPosts();

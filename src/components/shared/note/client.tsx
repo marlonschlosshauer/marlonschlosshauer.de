@@ -1,15 +1,15 @@
 "use client";
 
-import { FC, PropsWithChildren, createContext, use, useState } from "react";
-import Link from "next/link";
-import { PropsWithClassName } from "@/types/style";
+import { createContext, FC, PropsWithChildren, use, useState } from "react";
 import { Body } from "./Body";
 import { Exit } from "./Exit";
 import { Footer } from "./Footer";
 import { Frame as Frame_ } from "./Frame";
 import { Header } from "./Header";
 import { Headline } from "./Headline";
+import Link from "next/link";
 import { NoteVariant } from "./type";
+import { PropsWithClassName } from "@/types/style";
 
 interface ProviderData {
     isHidden: boolean;

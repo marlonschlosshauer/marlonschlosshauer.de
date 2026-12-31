@@ -1,9 +1,9 @@
 import { FC, PropsWithChildren } from "react";
-import clsx from "clsx";
 import { Chain } from "@/icons/Chain";
+import clsx from "clsx";
 import { extractText } from "@/lib/dom";
-import { slugify } from "@/lib/slug";
 import { PropsWithClassName } from "@/types/style";
+import { slugify } from "@/lib/slug";
 
 export const Anchor: FC<PropsWithChildren<PropsWithClassName>> = ({ className, children }) => {
     const id = slugify(extractText(children));

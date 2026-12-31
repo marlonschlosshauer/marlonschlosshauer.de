@@ -1,7 +1,7 @@
 import { FC, PropsWithChildren } from "react";
 import clsx from "clsx";
-import { PropsWithClassName } from "@/types/style";
 import { NoteVariant } from "./type";
+import { PropsWithClassName } from "@/types/style";
 
 const variantClasses: Record<NoteVariant, string> = {
     white: "border-white",

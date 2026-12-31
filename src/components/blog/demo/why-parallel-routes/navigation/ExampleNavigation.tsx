@@ -1,7 +1,7 @@
 "use client";
 
-import { ChangeEvent, FC, useState } from "react";
 import { BarLogo, DefaultLogo, FooLogo, Navigation } from "./Navigation";
+import { ChangeEvent, FC, useState } from "react";
 
 export const ExampleNavigation: FC = () => {
     const [path, setPath] = useState("default");

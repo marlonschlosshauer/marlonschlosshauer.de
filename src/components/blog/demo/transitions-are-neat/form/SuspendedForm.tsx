@@ -1,8 +1,8 @@
 "use client";
 
 import { FC, Suspense, useState } from "react";
-import { Select } from "@/components/shared/select/Select";
 import { Alternative } from "./Alternative";
+import { Select } from "@/components/shared/select/Select";
 
 const countries = [
     { label: "Germany", value: "de" },

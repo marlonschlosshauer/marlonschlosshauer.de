@@ -1,8 +1,8 @@
-import React from "react";
-import clsx from "clsx";
-import { PropsWithClassName } from "@/types/style";
 import { AuthorDate, AuthorDateProps } from "./author-date/AuthorDate";
 import { ReadTime, ReadTimeProps } from "./read-time/ReadTime";
+import clsx from "clsx";
+import { PropsWithClassName } from "@/types/style";
+import React from "react";
 import { ShareButton } from "./share-button/ShareButton";
 
 export type MetaProps = ReadTimeProps & AuthorDateProps;

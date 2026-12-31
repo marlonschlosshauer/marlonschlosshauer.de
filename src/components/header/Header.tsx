@@ -2,8 +2,8 @@
 
 import { FC } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { Logo } from "@/icons/Logo";
+import { usePathname } from "next/navigation";
 
 export const Header: FC = () => {
     const path = usePathname();

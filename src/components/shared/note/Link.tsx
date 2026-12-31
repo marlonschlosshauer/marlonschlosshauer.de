@@ -1,8 +1,8 @@
 import { FC, PropsWithChildren } from "react";
 import clsx from "clsx";
+import { Link as Link_ } from "../link/Link";
 import { LinkProps } from "next/link";
 import { PropsWithClassName } from "@/types/style";
-import { Link as Link_ } from "../link/Link";
 
 export const Link: FC<PropsWithChildren<PropsWithClassName<LinkProps>>> = ({
     children,

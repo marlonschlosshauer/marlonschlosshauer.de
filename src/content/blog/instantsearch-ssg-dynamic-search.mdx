@@ -38,11 +38,11 @@ At work we had a use case where we wanted to have "blocks" that allowed users to
 
 Problem #1 creates a nasty layout shift, but could be circumvented. It was problem #2 that made me want to dive deeper, as it was causing our Algolia bill to be far bigger than it needed to be. Ideally our solution should:
 
--   SSG based on a provided configuration (from our CMS)
--   Hydrate on the client without doing a request
--   Check if the URL is consistent with our state
--   Do a request if the URL does not match state
--   Allow user to further refine query with controls
+- SSG based on a provided configuration (from our CMS)
+- Hydrate on the client without doing a request
+- Check if the URL is consistent with our state
+- Do a request if the URL does not match state
+- Allow user to further refine query with controls
 
 ## Finding the right approach
 
