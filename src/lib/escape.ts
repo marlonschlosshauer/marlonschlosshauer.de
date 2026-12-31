@@ -1,3 +1,4 @@
+// oxlint-disable-next-line no-restricted-imports
 import { useEffect } from "react";
 
 export const useEscape = (callback: () => void) => {

@@ -78,7 +78,9 @@ export const PartyTrick = () => {
         setTimeout(() => {
             const tile = document.getElementById(`tile-${i}`);
             const container = scrollRef.current;
-            if (!tile || !container) return;
+            if (!tile || !container) {
+                return;
+            }
 
             const tileCenter = tile.offsetLeft + tile.offsetWidth / 2;
             const scrollLeft = tileCenter - container.offsetWidth / 2;

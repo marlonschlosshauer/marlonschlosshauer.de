@@ -1,3 +1,4 @@
+// oxlint-disable-next-line no-restricted-imports
 import { FC, PropsWithChildren, useEffect, useRef } from "react";
 
 export interface TrapProps {
@@ -30,15 +31,21 @@ export const Trap: FC<PropsWithChildren<TrapProps>> = ({ children, active = true
         };
 
         const handleKeyDown = (event: KeyboardEvent) => {
-            if (!active || !containerRef.current) return;
+            if (!active || !containerRef.current) {
+                return;
+            }
 
-            if (event.key !== "Tab") return;
+            if (event.key !== "Tab") {
+                return;
+            }
 
             const focusableElements = getFocusableElements(containerRef.current);
             const firstElement = focusableElements[0];
             const lastElement = focusableElements[focusableElements.length - 1];
 
-            if (!firstElement || !lastElement) return;
+            if (!firstElement || !lastElement) {
+                return;
+            }
 
             if (event.shiftKey && document.activeElement === firstElement) {
                 event.preventDefault();

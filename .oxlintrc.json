@@ -4,25 +4,53 @@
         "correctness": "error",
         "suspicious": "warn"
     },
-    "plugins": ["typescript", "react", "jsx-a11y", "nextjs"],
+    "plugins": ["typescript", "react", "jsx-a11y", "nextjs", "import", "oxc"],
     "rules": {
         "typescript/no-empty-object-type": "off",
         "typescript/no-explicit-any": "off",
         "react/react-in-jsx-scope": "off",
         "no-underscore-dangle": "off",
+        "curly": ["error", "all"],
+        "oxc/no-barrel-file": ["error", { "threshold": 0 }],
+        "import/no-default-export": "error",
+        "import/no-named-as-default": "off",
+        "import/no-unassigned-import": "off",
+        "react/function-component-definition": [
+            "error",
+            {
+                "namedComponents": "arrow-function",
+                "unnamedComponents": "arrow-function"
+            }
+        ],
+        "no-restricted-imports": [
+            "error",
+            {
+                "paths": [
+                    {
+                        "name": "react",
+                        "importNames": ["useEffect"],
+                        "message": "Try derived state, a key prop, useSyncExternalStore or refs first."
+                    }
+                ]
+            }
+        ],
         "sort-imports": [
             "warn",
             {
                 "ignoreCase": true,
                 "ignoreDeclarationSort": false,
                 "ignoreMemberSort": false,
-                "memberSyntaxSortOrder": [
-                    "none",
-                    "all",
-                    "multiple",
-                    "single"
-                ]
+                "memberSyntaxSortOrder": ["none", "all", "multiple", "single"]
             }
         ]
-    }
+    },
+    "overrides": [
+        {
+            "files": ["**/src/app/**/*.{ts,tsx}", "**/*.config.{ts,mjs}"],
+            "rules": {
+                "import/no-default-export": "off",
+                "react/function-component-definition": "off"
+            }
+        }
+    ]
 }

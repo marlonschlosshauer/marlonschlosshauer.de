@@ -44,7 +44,9 @@ export const Score = forwardRef<ScoreRef, PropsWithClassNames<ScoreProps, "block
                     value={formatStanding(value)}
                     onChange={onChange}
                     onKeyDown={e => {
-                        if (e.code === "Backspace") onBack?.();
+                        if (e.code === "Backspace") {
+                            onBack?.();
+                        }
                     }}
                     inputMode="numeric"
                     pattern="[0-9]*"
