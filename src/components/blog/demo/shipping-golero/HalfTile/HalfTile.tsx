@@ -32,7 +32,7 @@ export const HalfTile = forwardRef<HalfTileRef, PropsWithClassName<HalfTileProps
     (
         {
             disabled,
-            active,
+            active: _active,
             day,
             time,
             home,
@@ -57,7 +57,7 @@ export const HalfTile = forwardRef<HalfTileRef, PropsWithClassName<HalfTileProps
         });
 
         return (
-            <button onClick={onPress} disabled={disabled}>
+            <button onClick={onPress} disabled={disabled} aria-label={`${home} vs ${away}`}>
                 <div
                     className={clsx(
                         "flex flex-col gap-2.5 p-3 border-2 rounded-[20px] min-w-[160px]",

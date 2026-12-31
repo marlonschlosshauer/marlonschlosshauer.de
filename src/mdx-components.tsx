@@ -12,19 +12,23 @@ type CodeProps = ComponentPropsWithoutRef<"code">;
 type BlockquoteProps = ComponentPropsWithoutRef<"blockquote">;
 
 const components: MDXComponents = {
+    // oxlint-disable-next-line jsx-a11y/heading-has-content -- content comes via spread props
     h1: (props: HeadingProps) => <h1 className="font-semibold mb-8 text-2xl" {...props} />,
     h2: (props: HeadingProps) => (
         <Anchor className="mt-8 my-3">
+            {/* oxlint-disable-next-line jsx-a11y/heading-has-content -- content comes via spread props */}
             <h2 className="font-semibold text-xl" {...props} />
         </Anchor>
     ),
     h3: (props: HeadingProps) => (
         <Anchor className="my-2">
+            {/* oxlint-disable-next-line jsx-a11y/heading-has-content -- content comes via spread props */}
             <h3 className="font-semibold text-md" {...props} />
         </Anchor>
     ),
     h4: (props: HeadingProps) => (
         <Anchor>
+            {/* oxlint-disable-next-line jsx-a11y/heading-has-content -- content comes via spread props */}
             <h4 className="font-medium text-md" {...props} />
         </Anchor>
     ),

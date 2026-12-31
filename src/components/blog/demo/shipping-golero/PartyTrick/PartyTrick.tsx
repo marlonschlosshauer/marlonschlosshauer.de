@@ -130,6 +130,7 @@ export const PartyTrick = () => {
                 ref={scrollRef}
                 className="overflow-x-scroll scroll-smooth -ml-16 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                 <ol className="flex flex-row gap-2 pl-16">
+                    {/* oxlint-disable-next-line react/refs -- refs.current is a stable array, not a DOM ref */}
                     {MATCHES.map((match, i) => (
                         <li id={`tile-${i}`} className="tile" key={i}>
                             <HalfTile
