@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
         "/opengraph-image": ["./public/font/**/*"],
     },
     htmlLimitedBots: /.*/,
+    agentRules: false,
 };
 
 const withMDX = createMDX({});
