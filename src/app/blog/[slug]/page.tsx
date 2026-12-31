@@ -25,7 +25,7 @@ export const generateMetadata = async ({ params }: PostProps): Promise<Metadata>
     return buildMetadata(metadata);
 };
 
-export default async function Post({ params }: PostProps) {
+export default async function PostPage({ params }: PostProps) {
     const { slug } = await params;
 
     const { default: Post, metadata } = await import(`@/content/blog/${slug}.mdx`).catch(() =>

@@ -17,7 +17,7 @@ export const Form: FC = () => {
     const [isPending, startTransition] = useTransition();
     const [country, setCountry] = useState<string | null>(null);
 
-    const onSetCountry = (country: string | null) => startTransition(() => setCountry(country));
+    const onSetCountry = (c: string | null) => startTransition(() => setCountry(c));
 
     const onConfirm = () =>
         startTransition(() => {

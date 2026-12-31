@@ -1,4 +1,4 @@
-import { FC, PropsWithChildren, useEffect, useRef } from "react";
+import { FC, PropsWithChildren, useCallback, useEffect, useRef } from "react";
 
 export interface TrapProps {
     active?: boolean;
@@ -8,7 +8,7 @@ export const Trap: FC<PropsWithChildren<TrapProps>> = ({ children, active = true
     const containerRef = useRef<HTMLDivElement>(null);
     const previousActiveElementRef = useRef<Element | null>(null);
 
-    const getFocusableElements = (container: HTMLElement): HTMLElement[] => {
+    const getFocusableElements = useCallback((container: HTMLElement): HTMLElement[] => {
         const focusableSelectors = [
             "a[href]",
             "button:not([disabled])",
@@ -26,7 +26,7 @@ export const Trap: FC<PropsWithChildren<TrapProps>> = ({ children, active = true
             const tabIndex = element.tabIndex;
             return tabIndex !== -1;
         });
-    };
+    }, []);
 
     const handleKeyDown = (event: KeyboardEvent) => {
         if (!active || !containerRef.current) return;

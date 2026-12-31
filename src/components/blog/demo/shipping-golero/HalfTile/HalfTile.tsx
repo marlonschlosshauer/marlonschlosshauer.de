@@ -42,7 +42,7 @@ export const HalfTile = forwardRef<HalfTileRef, PropsWithClassName<HalfTileProps
             className,
             ...props
         },
-        forwardRef
+        frwdRef
     ) => {
         const homeStandingRef = useRef<HTMLInputElement | null>(null);
         const awayStandingRef = useRef<HTMLInputElement | null>(null);
@@ -51,7 +51,7 @@ export const HalfTile = forwardRef<HalfTileRef, PropsWithClassName<HalfTileProps
             ...props,
             homeStanding,
             awayStanding,
-            forwardRef,
+            forwardRef: frwdRef,
             homeStandingRef,
             awayStandingRef,
         });
