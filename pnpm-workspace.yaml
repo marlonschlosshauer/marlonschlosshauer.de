@@ -1,6 +1,7 @@
+packages: []
 minimumReleaseAgeExclude:
-    - "@mdx-js/loader@3.2.0"
-    - "@mdx-js/react@3.2.0"
+  - "@mdx-js/loader@3.2.0"
+  - "@mdx-js/react@3.2.0"
 overrides:
-    "@types/react": "19.3.4"
-    "@types/react-dom": "19.3.0"
+  "@types/react": "19.3.4"
+  "@types/react-dom": "19.3.0"

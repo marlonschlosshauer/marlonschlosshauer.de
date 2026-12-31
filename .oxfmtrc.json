@@ -7,5 +7,5 @@
     "bracketSameLine": true,
     "arrowParens": "avoid",
     "sortPackageJson": false,
-    "ignorePatterns": ["build", "coverage", "node_modules", ".git", ".next"]
+    "ignorePatterns": ["build", "coverage", "node_modules", ".git", ".next", "**/*.yaml"]
 }
