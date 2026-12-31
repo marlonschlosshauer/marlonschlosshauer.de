@@ -2,7 +2,7 @@ import { promises as fs } from "fs";
 import path from "path";
 
 export const getBlogPosts = async (tags?: string[]) => {
-    const entries = await fs.readdir(path.join(process.cwd(), ...["src", "content", "blog"]), {
+    const entries = await fs.readdir(path.join(process.cwd(), "src", "content", "blog"), {
         recursive: true,
         withFileTypes: true,
     });
