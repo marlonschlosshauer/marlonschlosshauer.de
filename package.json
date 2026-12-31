@@ -4,6 +4,7 @@
     "private": true,
     "description": "Personal website",
     "version": "1.0.0",
+    "packageManager": "pnpm@12.26.0",
     "author": "Marlon Schlosshauer <marlon@gedankenessen.de>",
     "scripts": {
         "dev": "next dev",
